@@ -1,0 +1,9 @@
+# Solo imagenes JPEG dentro de laminas/
+*
+!README.md
+!.gitignore
+!laminas/
+!laminas/**/
+!laminas/**/*.jpg
+!laminas/**/*.jpeg
+!laminas/.gitkeep
